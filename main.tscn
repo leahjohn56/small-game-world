@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c6lbgddmt0epp"]
+
+[ext_resource type="Texture2D" uid="uid://dex0en8p1ctxb" path="res://pinkcastle.jpg" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://duuyal3hviqgr" path="res://rainbow.png" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://b8wsktjt5drd5" path="res://player.tscn" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://b2nwjfl2kuo20" path="res://treasure chest.png" id="4_lquwl"]
+[ext_resource type="Texture2D" uid="uid://8mbrf0pkpuut" path="res://alicorn.png" id="5_lquwl"]
+
+[node name="Main" type="Node2D" unique_id=841821260]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=486044960]
+position = Vector2(574, 319.99997)
+scale = Vector2(1.5944445, 1.2074074)
+texture = ExtResource("1_0xm2m")
+
+[node name="Rainbow" type="Sprite2D" parent="." unique_id=1507829941]
+position = Vector2(579, 386)
+scale = Vector2(0.066125, 0.09891536)
+texture = ExtResource("2_1bvp3")
+
+[node name="Player" parent="." unique_id=1330145788 instance=ExtResource("2_h2yge")]
+position = Vector2(-9, 147)
+
+[node name="Chest" type="Sprite2D" parent="." unique_id=93918304]
+position = Vector2(834, 504)
+scale = Vector2(0.083116435, 0.06646006)
+texture = ExtResource("4_lquwl")
+
+[node name="Unicorn" type="Sprite2D" parent="." unique_id=249650539]
+position = Vector2(307, 480)
+scale = Vector2(0.5333333, 0.5233334)
+texture = ExtResource("5_lquwl")

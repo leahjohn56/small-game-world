@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b8wsktjt5drd5"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sh265"]
+load_path = "res://.godot/imported/cupcake.png-ce14b8488ffce9f584db6e8460378f1f.ctex"
+
+[node name="Player" type="CharacterBody2D" unique_id=1330145788]
+
+[node name="Cupcake" type="Sprite2D" parent="." unique_id=1860716378]
+position = Vector2(591, 304)
+texture = SubResource("CompressedTexture2D_sh265")
